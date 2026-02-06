@@ -1,0 +1,32 @@
+# CineMind Backend Dependencies
+# FastAPI Framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+
+# Database
+sqlalchemy[asyncio]==2.0.25
+aiosqlite==0.19.0
+
+# Data Validation
+pydantic==2.6.1
+pydantic-settings==2.1.0
+
+# HTTP Client
+httpx==0.26.0
+
+# AI - Azure OpenAI
+openai==1.12.0
+
+# ML/Data Science
+scikit-learn==1.4.0
+numpy==1.26.4
+
+# Utilities
+python-dotenv==1.0.1
+rich==13.7.0
+
+# Testing
+pytest==8.0.0
+pytest-asyncio==0.23.4
+pytest-cov==4.1.0

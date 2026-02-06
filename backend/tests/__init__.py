@@ -1,0 +1,3 @@
+"""
+CineMind Backend Tests
+"""
